@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aditya's cloud and DevOps learning portfolio.">
+  <title>Aditya | Cloud & DevOps Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">AD<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> CLOUD • LINUX • DEVOPS</p>
+        <h1>Hi, I'm <span>Aditya.</span><br>Building in the cloud.</h1>
+        <p class="hero-text">Aspiring Cloud & DevOps Engineer focused on cloud infrastructure, Linux, networking, and practical projects.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-quiet" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>Cloud</strong><small>Azure & AWS learning</small></div>
+          <div><strong>Systems</strong><small>Linux & networking</small></div>
+          <div><strong>Build</strong><small>Hands-on projects</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative cloud infrastructure illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="cloud-card">
+          <div class="cloud-top"><span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span><span class="cloud-label">CLOUD CONSOLE</span></div>
+          <div class="cloud-symbol">☁</div>
+          <div class="server-row"><i></i><span>Virtual machine</span><b>RUNNING</b></div>
+          <div class="server-row"><i></i><span>Network</span><b>CONNECTED</b></div>
+          <div class="server-row"><i></i><span>Web server</span><b>ONLINE</b></div>
+          <div class="terminal"><span>aditya@cloud:~$</span><br>deploying ideas<span class="cursor">_</span></div>
+        </div>
+        <span class="float-tag tag-azure">AZURE</span>
+        <span class="float-tag tag-linux">LINUX</span>
+        <span class="float-tag tag-devops">DEVOPS</span>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container two-column">
+        <div>
+          <p class="eyebrow">01 / ABOUT ME</p>
+          <h2>Curious mind.<br><span>Practical mindset.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>I'm Aditya, an aspiring Cloud and DevOps Engineer developing skills in cloud platforms, Linux administration, networking, and web technologies.</p>
+          <p>I enjoy learning by building: setting up virtual machines, exploring cloud services, configuring web servers, and understanding how systems connect and run.</p>
+          <div class="chips"><span>Always learning</span><span>Hands-on practice</span><span>Problem solving</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / TOOLKIT</p><h2>Skills I'm <span>working with.</span></h2></div>
+        <p class="section-note">A growing toolkit across cloud, systems, networking, and development.</p>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">☁</div><h3>Cloud platforms</h3><p>Microsoft Azure · AWS</p><small>VMs, storage, networking, IAM fundamentals</small></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Linux & systems</h3><p>Linux · Ubuntu · Rocky Linux</p><small>CLI, users, permissions, services, web servers</small></article>
+        <article class="skill-card"><div class="skill-icon">⌁</div><h3>Networking</h3><p>CCNA fundamentals</p><small>TCP/IP, VLANs, routing, DNS, SSH</small></article>
+        <article class="skill-card"><div class="skill-icon">⌨</div><h3>Web development</h3><p>HTML · CSS · JavaScript · React</p><small>Responsive layouts and front-end foundations</small></article>
+        <article class="skill-card"><div class="skill-icon">▤</div><h3>Databases</h3><p>SQL</p><small>Queries, filtering, grouping, joins</small></article>
+        <article class="skill-card"><div class="skill-icon">⚙</div><h3>DevOps foundations</h3><p>Cloud operations</p><small>Deployment concepts, automation, troubleshooting</small></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / SELECTED PRACTICE</p><h2>Projects & <span>labs.</span></h2></div>
+          <p class="section-note">A few practical areas I'm exploring. Add your screenshots and GitHub links as you complete each project.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-visual visual-cloud"><span class="visual-label">AZURE LAB</span><div class="vm-window"><span>● ● ●</span><strong>Linux VM</strong><small>SSH  /  Web server  /  Public IP</small><div class="vm-line"></div><div class="vm-line short"></div></div></div>
+            <div class="project-info"><p class="project-type">CLOUD INFRASTRUCTURE</p><h3>Azure Linux Virtual Machine</h3><p>Practice provisioning a Linux VM, connecting over SSH, managing access, and hosting a simple website.</p><div class="tag-list"><span>Azure</span><span>Linux</span><span>SSH</span><span>Apache</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-terminal"><span class="visual-label">LINUX LAB</span><div class="code-lines"><i>$ whoami</i><b>aditya</b><i>$ systemctl status</i><b class="green">● active</b><i>$ ls -la</i><b>projects/  notes/</b></div></div>
+            <div class="project-info"><p class="project-type">SYSTEM ADMINISTRATION</p><h3>Linux Command Practice</h3><p>Hands-on practice with files, directories, permissions, users, groups, and services.</p><div class="tag-list"><span>Linux</span><span>Bash</span><span>CLI</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-network"><span class="visual-label">NETWORKING LAB</span><div class="network-nodes"><i>PC</i><b>↔</b><i>SW</i><b>↔</b><i>R</i></div><small>LAN · VLAN · ROUTING</small></div>
+            <div class="project-info"><p class="project-type">NETWORKING</p><h3>Networking Fundamentals</h3><p>Study and practise IP addressing, VLAN concepts, routing, and connectivity troubleshooting.</p><div class="tag-list"><span>CCNA</span><span>TCP/IP</span><span>Routing</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container journey">
+      <p class="eyebrow">04 / CURRENT FOCUS</p>
+      <h2>Learning today.<br><span>Building for tomorrow.</span></h2>
+      <div class="journey-track">
+        <div><b>01</b><strong>Cloud fundamentals</strong><small>Azure & AWS services</small></div>
+        <div><b>02</b><strong>Linux administration</strong><small>Systems and troubleshooting</small></div>
+        <div><b>03</b><strong>Networking</strong><small>CCNA concepts and labs</small></div>
+        <div><b>04</b><strong>DevOps practices</strong><small>Deployment and automation</small></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div><p class="eyebrow">05 / CONTACT</p><h2>Let's connect<br><span>and build something.</span></h2><p class="contact-copy">Have a project, learning opportunity, or idea to discuss? I'd be happy to connect.</p></div>
+        <div class="contact-panel">
+          <p class="contact-label">YOUR NEXT STEP</p>
+          <p>Replace this panel with your real contact details and profile links.</p>
+          <a href="mailto:your-email@example.com" class="contact-link">your-email@example.com <span>↗</span></a>
+          <p class="contact-hint">Update the email address in <code>index.html</code> before publishing.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="brand" href="#home">AD<span>.</span></a><p>Designed & built by Aditya · Cloud & DevOps journey</p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
